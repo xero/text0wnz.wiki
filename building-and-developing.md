@@ -180,7 +180,7 @@ npm run server [port] [options]
 ```
 - Starts Node.js collaboration server
 - Default port: 1337
-- See [collaboration-server.md](collaboration-server.md) for options
+- See [collaboration-server.md](collaboration-server) for options
 
 ### Code Quality Scripts
 
@@ -242,7 +242,7 @@ npm run test:unit
 ```
 - Runs Vitest unit tests
 - Generates coverage report
-- See [testing.md](testing.md) for details
+- See [testing.md](testing) for details
 
 **`bun test:e2e`** - Run end-to-end tests
 ```bash
@@ -252,7 +252,7 @@ npm run test:e2e
 ```
 - Runs Playwright E2E tests
 - Tests in Chrome, Firefox, WebKit
-- See [testing.md](testing.md) for details
+- See [testing.md](testing) for details
 
 **`bun test:install`** - Install test dependencies
 ```bash
@@ -634,7 +634,7 @@ bun upgrade  # Update to latest version
 
 ## See Also
 
-- [Testing](testing.md) - Testing framework details
-- [Collaboration Server](collaboration-server.md) - Server configuration
-- [Editor Client](editor-client.md) - Frontend application
-- [Other Tools](other-tools.md) - Additional development tools
+- [Testing](testing) - Testing framework details
+- [Collaboration Server](collaboration-server) - Server configuration
+- [Editor Client](editor-client) - Frontend application
+- [Other Tools](other-tools) - Additional development tools

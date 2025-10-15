@@ -146,7 +146,7 @@ Toggle grid with G key. Useful for alignment and precision work.
 
 ### Font Selection
 
-Access via View menu. Choose from classic ANSI fonts and modern XBIN fonts. See [fonts.md](fonts.md) for a complete list.
+Access via View menu. Choose from classic ANSI fonts and modern XBIN fonts. See [fonts.md](fonts) for a complete list.
 
 ### SAUCE Metadata
 
@@ -271,4 +271,4 @@ When connected to the collaboration server:
 - Session persistence
 - User presence indicators
 
-See [collaboration-server.md](collaboration-server.md) for server setup and details.
+See [collaboration-server.md](collaboration-server) for server setup and details.

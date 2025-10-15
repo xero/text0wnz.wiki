@@ -687,6 +687,6 @@ Tests run automatically on:
 
 ## See Also
 
-- [Building and Developing](building-and-developing.md) - Build process and tools
-- [Editor Client](editor-client.md) - Frontend application details
-- [Collaboration Server](collaboration-server.md) - Backend server details
+- [Building and Developing](building-and-developing) - Build process and tools
+- [Editor Client](editor-client) - Frontend application details
+- [Collaboration Server](collaboration-server) - Backend server details

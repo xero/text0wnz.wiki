@@ -592,6 +592,6 @@ curl http://localhost/nginx_status
 
 ## See Also
 
-- [Collaboration Server](collaboration-server.md) - Server setup and configuration
-- [Building and Developing](building-and-developing.md) - Build process
-- [Testing](testing.md) - Testing setup
+- [Collaboration Server](collaboration-server) - Server setup and configuration
+- [Building and Developing](building-and-developing) - Build process
+- [Testing](testing) - Testing setup

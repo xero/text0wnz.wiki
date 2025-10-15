@@ -7,20 +7,20 @@ This directory contains comprehensive guides for using, developing, testing, and
 ## Quick Links
 
 ### For Users
-- Start here: [Editor Client](editor-client.md)
-- Learn keyboard shortcuts: [Editor Client - Key Bindings](editor-client.md#key-bindings--mouse-controls)
-- File formats: [Editor Client - File Operations](editor-client.md#file-operations)
-- [PWA Install](docs/install-pwa.md): Guide to installing the app on multiple platforms
+- Start here: [Editor Client](editor-client)
+- Learn keyboard shortcuts: [Editor Client - Key Bindings](editor-client#key-bindings--mouse-controls)
+- File formats: [Editor Client - File Operations](editor-client#file-operations)
+- [PWA Install](docs/install-pwa): Guide to installing the app on multiple platforms
 
 ### For Developers
-- Start here: [Building and Developing](building-and-developing.md)
-- Testing: [Testing Guide](testing.md)
-- Code quality: [Building and Developing - Linting and Formatting](building-and-developing.md#linting-and-formatting)
+- Start here: [Building and Developing](building-and-developing)
+- Testing: [Testing Guide](testing)
+- Code quality: [Building and Developing - Linting and Formatting](building-and-developing#linting-and-formatting)
 
 ### For System Administrators
-- Start here: [Webserver Configuration](webserver-configuration.md)
-- Collaboration server: [Collaboration Server](collaboration-server.md)
-- Monitoring: [Other Tools - Monitoring Tools](other-tools.md#monitoring-tools)
+- Start here: [Webserver Configuration](webserver-configuration)
+- Collaboration server: [Collaboration Server](collaboration-server)
+- Monitoring: [Other Tools - Monitoring Tools](other-tools#monitoring-tools)
 
 ---
 
@@ -28,7 +28,7 @@ This directory contains comprehensive guides for using, developing, testing, and
 
 ### Application Guides
 
-- **[Editor Client](editor-client.md)** - Frontend text art editor application
+- **[Editor Client](editor-client)** - Frontend text art editor application
   - Drawing tools and features
   - Keyboard shortcuts and mouse controls
   - Color management and palettes
@@ -36,7 +36,7 @@ This directory contains comprehensive guides for using, developing, testing, and
   - Canvas operations
   - Client-side architecture
 
-- **[Collaboration Server](collaboration-server.md)** - Backend real-time collaboration server
+- **[Collaboration Server](collaboration-server)** - Backend real-time collaboration server
   - Server architecture and features
   - Installation and setup
   - Command-line options
@@ -47,7 +47,7 @@ This directory contains comprehensive guides for using, developing, testing, and
 
 ### Development Guides
 
-- **[Building and Developing](building-and-developing.md)** - Development workflow and build process
+- **[Building and Developing](building-and-developing)** - Development workflow and build process
   - Requirements and quick start
   - Build tools (Vite, PostCSS, Tailwind CSS)
   - NPM scripts reference
@@ -56,7 +56,7 @@ This directory contains comprehensive guides for using, developing, testing, and
   - Linting and formatting (ESLint, Prettier)
   - Project structure
 
-- **[Testing](testing.md)** - Comprehensive testing guide
+- **[Testing](testing)** - Comprehensive testing guide
   - Testing strategy (Vitest, Testing Library, Playwright)
   - Unit testing with Vitest
   - DOM/component testing with Testing Library
@@ -67,7 +67,7 @@ This directory contains comprehensive guides for using, developing, testing, and
 
 ### Deployment Guides
 
-- **[Webserver Configuration](webserver-configuration.md)** - Webserver setup and configuration
+- **[Webserver Configuration](webserver-configuration)** - Webserver setup and configuration
   - Nginx configuration (recommended)
   - Apache configuration
   - Caddy configuration
@@ -76,7 +76,7 @@ This directory contains comprehensive guides for using, developing, testing, and
   - Troubleshooting
   - Monitoring
 
-- **[Other Tools](other-tools.md)** - Additional development and deployment tools
+- **[Other Tools](other-tools)** - Additional development and deployment tools
   - Development tools (pin-github-action, npm-check-updates)
   - Git tools and hooks
   - Code quality tools
@@ -88,13 +88,13 @@ This directory contains comprehensive guides for using, developing, testing, and
 
 ## Technical Specifications
 
-- **[SAUCE Format](sauce-format.md)** - SAUCE metadata format specification
-- **[XBin Format](xb-format.md)** - XBin file format specification
-- **[Fonts](fonts.md)** - Complete font reference and previews
+- **[SAUCE Format](sauce-format)** - SAUCE metadata format specification
+- **[XBin Format](xb-format)** - XBin file format specification
+- **[Fonts](fonts)** - Complete font reference and previews
 
 ## Additional Resources
 
-- **[Privacy Policy](privacy.md)** - Privacy policy and data handling
+- **[Privacy Policy](privacy)** - Privacy policy and data handling
 - **[Logos](logos.txt)** - ASCII art logos for the project
 - **[Pre-commit Hook](pre-commit)** - Git pre-commit hook script
 - **[Examples](examples/)** - Sample artwork to view and edit
@@ -148,4 +148,4 @@ When contributing documentation:
 
 - **Issues:** [GitHub Issues](https://github.com/xero/teXt0wnz/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/xero/teXt0wnz/discussions)
-- **Main README:** [../README.md](../README.md)
+- **Main README:** [../README.md](../README)

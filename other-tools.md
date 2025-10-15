@@ -741,7 +741,7 @@ curl -i -N \
 
 ## See Also
 
-- [Building and Developing](building-and-developing.md) - Development workflow
-- [Testing](testing.md) - Testing tools and setup
-- [Collaboration Server](collaboration-server.md) - Server configuration
-- [Webserver Configuration](webserver-configuration.md) - Webserver setup
+- [Building and Developing](building-and-developing) - Development workflow
+- [Testing](testing) - Testing tools and setup
+- [Collaboration Server](collaboration-server) - Server configuration
+- [Webserver Configuration](webserver-configuration) - Webserver setup
