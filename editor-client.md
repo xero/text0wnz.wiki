@@ -121,7 +121,7 @@ The teXt0wnz client is a browser-based text art editor supporting ANSI, ASCII, X
 
 ### iCE Colors
 
-Extended 16-color background palette (normally only 8 are available in ANSI). Enable via the View menu or I key. Required for certain artwork styles.
+Extended 16-color background palette (normally only 8 are available in ANSI). Required for certain artwork styles.
 
 ### Color Conflict Resolution
 
@@ -146,7 +146,7 @@ Toggle grid with G key. Useful for alignment and precision work.
 
 ### Font Selection
 
-Access via View menu. Choose from classic ANSI fonts and modern XBIN fonts. See [fonts.md](fonts) for a complete list.
+Choose from classic ANSI fonts and modern XBIN fonts. See [fonts.md](fonts) for a complete list.
 
 ### SAUCE Metadata
 

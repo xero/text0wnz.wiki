@@ -2,106 +2,167 @@
 
 ![overview](img/overview.png)
 
+## Color Management
+
 ![color-palette](img/color-palette.png)
 
-![top-left-nav](img/top-left-nav.png)
+### Current Colors
 
-![file-menu](img/file-menu.png)
+- Foreground and background color selection
+- Click to swap foreground/background colors
 
-![edit-menu](img/edit-menu.png)
+### Color Palette
 
-![sauce](img/sauce.png)
+- 16-color ANSI palette (8 standard + 8 bright colors)
+- Real-time color preview
+- Quick color swap (Q key)
+- Double click to change color (XBIN files only)
 
-![top-right-nav](img/top-right-nav.png)
-
-![resolution](img/resolution.png)
+# Tools
 
 ![tools](img/tools.png)
 
-![keyboard](img/keyboard.png)
+## ![keyboard](img/keyboard.png) Keyboard Mode
 
-![fkeys](img/fkeys.png)
+Full text input with navigation controls. Type characters directly onto the canvas with arrow keys, Home/End, Page Up/Down navigation.
+
+![f-key legend](img/fkeys.png)
+
+_Tip_: click the F-key legend preview to insert that character to the current cell.
+
+## ![brush](img/brush.png) Brushes
 
 ![brush-menu](img/brush-menu.png)
 
-![brush](img/brush.png)
 
-![character-panel](img/character-panel.png)
+### Freehand/Half Block
+
+Draw with half-blocks for pixel-like drawing. Pressure-sensitive drawing, hold Shift for straight lines. Perfect for detailed shading work.
+
+### Shading Brush
+
+Draw with shading blocks (░▒▓). Pressure-sensitive with 'reduce mode' when holding Shift. Ideal for gradients and texture effects.
 
 ![shading-panel](img/shading-panel.png)
 
-![fill](img/fill.png)
+### Character Brush
 
-![shapes](img/shapes.png)
+Draw with any ASCII/extended character from the character palette. Includes a character picker for selecting specific glyphs.
+
+![character-panel](img/character-panel.png)
+
+
+## ![fill](img/fill.png) Fill Tool
+
+Flood fill for colors and text patterns with smart attribute handling to preserve existing artwork while changing colors.
+
+## ![shapes](img/shapes.png) Shapes
 
 ![shape-tools](img/shape-tools.png)
+
+### Line Tool
+
+Draw straight lines with automatic color conflict resolution. Great for creating borders and geometric designs.
+
+![line](img/line.png)
+
+### Square/Circle Tool
+
+Draw rectangles, circles, and ellipses. Choose between outline or filled shapes with real-time preview.
 
 ![square](img/square.png)
 
 ![circle](img/circle.png)
 
-![line](img/line.png)
+## ![selection tool](img/selectiontool.png) Selection Tool
 
 ![selection-menu](img/selection-menu.png)
 
+Visually highlight rectangular sections of the canvas and apply transformations to it.
+
+- Flip Horizontally
+- Flip Vertically
+- Move
+- Cut
+- Copy
+- Paste (from app clipboard)
+- System Paste (from operating system clipboard)
+
+The default selection mode is white:
+
 ![selection](img/selection.png)
 
-![selectiontool](img/selectiontool.png)
+Move mode is orange:
 
 ![move](img/move.png)
 
-![sample](img/sample.png)
+## ![sample](img/sample.png) Sample Tool
 
-![mirror](img/mirror.png)
+Setup the editor foreground/background color and brush tool with the selected cell.
+
+## ![mirror](img/mirror.png) Mirror Mode
+
+Horizontally mirrors any drawing tool on the opposite site of the canvas.
+
+**Example**:
 
 ![mirror-mode](img/mirror-mode.png)
 
-
 ## ![font](img/font.png) Fonts
 
-Change the font options for your artwork.
 ![font-menu](img/font-menu.png)
+
+Change the font options for your artwork.
 
 ### Font Select
 Choose from classic ANSI fonts and modern XBIN fonts. See [fonts.md](fonts) for a complete list.
+
 ![font-select](img/font-select.png)
 
 ### iCE Colors
+
 Extended 16-color background palette (normally only 8 are available in ANSI). Required for certain artwork styles.
 
 ### 9pt Font
+
 A special "extra pixel" wide mode.
 
 #### Font Examples
+
 **Font**: XBIN topaz_437
+
 ![topaz437](img/topaz437.png)
 
 **Font**: XBIN topaz_437 with 9pt
+
 ![9pt](img/9pt.png)
 
 **Font**: IBM Code Page 437
+
 ![CP437](img/CP437.png)
 
 **Font**: Commodore C64 Petscii
+
 ![Petscii](img/Petscii.png)
 
 **Font**: Amiga MicroKnight
+
 ![microknight](img/microknight.png)
 
 ## ![history](img/history.png) History
 
-- Up to 1000 undo operations
-- Ctrl+Z to undo
-- Ctrl+Y to redo
-- History maintained during session
-
 ![history-menu](img/history-menu.png)
 
-## ![grid](img/grid.png) Grid Overlay
+- Up to 1000 undo operations
+- `ctrl+z` to undo
+- `ctrl+y` to redo
+- History maintained during session
+
+## ![grid](img/gridtool.png) Grid Overlay
 
 Toggles the visual grid. Useful for alignment and precision work.
 
-![gridtool](img/gridtool.png)
+![grid example](img/grid.png)
 
 ## ![modeselect](img/modeselect.png) Mode Toggle
 
@@ -110,3 +171,33 @@ This button toggles light / dark mode interface colors
 ![dark-mode](img/dark-mode.png)
 
 ![light-mode](img/light-mode.png)
+
+# Top Bar
+
+## ![top-left-nav](img/top-left-nav.png) Menus
+
+### File Menu
+
+File operations allowing your to create, open, and save artwork in multiple file types
+
+![file-menu](img/file-menu.png)
+
+### Edit Menu
+
+Edit operations to quickly add/remove rows/columns, erase sections, and more.
+
+![edit-menu](img/edit-menu.png)
+
+### Sauce Editor
+
+Sauce is a special metadata format created by the ANSI text art scene. It allows for title, author, release group, and comments. Read more about the [Sauce Format](sauce-format).
+
+![sauce](img/sauce.png)
+
+## ![top-right-nav](img/top-right-nav.png) Status Display
+
+The section of the UI display the current canvas size, font, and cursor position. Clicking the Resolution or Font Name will open their respective options menus.
+
+![resolution](img/resolution.png)
+
+Text art is resolution is calculated by columns and rows. 80 x 25 is the default size of dial-up BBS screens, and is still a very common  size for text art to this day. But feel feel to make it as large as you like, even use the 80th column _\*gasps!\*_
