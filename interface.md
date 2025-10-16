@@ -86,6 +86,10 @@ Draw with any character from the font. Includes a character picker for selecting
 
 ![character-panel](img/character-panel.png)
 
+### Colorize/Attribute Brush
+
+Paint/recolor the foreground and background colors of the selected cell.
+
 ## ![fill](img/fill.png) Fill Tool
 
 Flood fill for colors and text patterns with smart attribute handling to preserve existing artwork while changing colors.
