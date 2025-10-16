@@ -1,8 +1,8 @@
 # teXt0wnz interface
 
-![overview](img/overview.png)
+Quick Reference:
 
----
+![overview](img/overview.png)
 
 # Top Bar
 
@@ -28,13 +28,13 @@ Sauce is a special metadata format created by the ANSI text art scene. It allows
 
 ## ![top-right-nav](img/top-right-nav.png) Status Display
 
-The section of the UI display the current canvas size, font, and cursor position. Clicking the Resolution or Font Name will open their respective options menus.
+This section of the UI display the current canvas size, font, and cursor position. Clicking the Resolution or Font Name will open their respective options menus.
+
+## Canvas Resolution / Size
 
 ![resolution](img/resolution.png)
 
 Text art is resolution is calculated by columns and rows. 80 x 25 is the default size of dial-up BBS screens, and is still a very common  size for text art to this day. But feel free to make it as large as you like, even use the 80th column _\*gasps!\*_
-
----
 
 # Color Management
 
@@ -52,8 +52,6 @@ Text art is resolution is calculated by columns and rows. 80 x 25 is the default
 - Quick color swap (Q key)
 - Double click to change color (XBIN files only)
 
----
-
 # Tools
 
 ![tools](img/tools.png)
@@ -62,7 +60,7 @@ Some tool such as "Brushes" have many options or sub-tools. Clicking the tool ic
 
 ## ![keyboard](img/keyboard.png) Keyboard Mode
 
-Full text input with navigation controls. Type characters directly onto the canvas. Use the F-key to type block shadhing characters like traditional ANSI editors. Navigate the canvas with arrow keys, Home/End, Page Up/Down navigation.
+Full text input with navigation controls. Type characters directly onto the canvas. Use the F-key to insert block shadhing characters (`░▒▓`) like traditional ANSI editors. Navigate the canvas with the arrow keys, home/end, and page up/down.
 
 ![f-key legend](img/fkeys.png)
 
@@ -72,14 +70,13 @@ _Tip_: click the F-key legend preview to insert that character to the current ce
 
 ![brush-menu](img/brush-menu.png)
 
-
 ### Freehand/Half Block
 
 Draw with half-blocks for pixel-like drawing. Hold Shift for straight lines. Perfect for detailed shading work.
 
 ### Shading Brush
 
-Draw with shading blocks (░▒▓). 'Reduce mode' when holding Shift. Ideal for gradients and texture effects. Includes a block color gradient picker. Click the 'X' to close it, or drag it around using the top area.
+Draw with shading blocks (`░▒▓`). 'Reduce mode' when holding Shift. Ideal for gradients and texture effects. Includes a block color gradient picker. Click the 'X' to close it, or drag it around using the top area.
 
 ![shading-panel](img/shading-panel.png)
 
@@ -135,7 +132,7 @@ Move mode is orange:
 
 ## ![sample](img/sample.png) Sample Tool
 
-Setup the editor foreground/background color and brush tool with the selected cell.
+Sync the editor foreground/background color and brush tool with the selected cell.
 
 ## ![mirror](img/mirror.png) Mirror Mode
 
