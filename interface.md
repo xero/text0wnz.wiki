@@ -2,29 +2,67 @@
 
 ![overview](img/overview.png)
 
-## Color Management
+---
+
+# Top Bar
+
+## ![top-left-nav](img/top-left-nav.png) Editor Menus
+
+### File Menu
+
+File operations allowing your to create, open, and save artwork in multiple file types
+
+![file-menu](img/file-menu.png)
+
+### Edit Menu
+
+Edit operations to quickly add/remove rows/columns, erase sections, and more.
+
+![edit-menu](img/edit-menu.png)
+
+### Sauce Editor
+
+Sauce is a special metadata format created by the ANSI text art scene. It allows for title, author, release group, and comments. Read more about the [Sauce Format](sauce-format).
+
+![sauce](img/sauce.png)
+
+## ![top-right-nav](img/top-right-nav.png) Status Display
+
+The section of the UI display the current canvas size, font, and cursor position. Clicking the Resolution or Font Name will open their respective options menus.
+
+![resolution](img/resolution.png)
+
+Text art is resolution is calculated by columns and rows. 80 x 25 is the default size of dial-up BBS screens, and is still a very common  size for text art to this day. But feel free to make it as large as you like, even use the 80th column _\*gasps!\*_
+
+---
+
+# Color Management
 
 ![color-palette](img/color-palette.png)
 
-### Current Colors
+# Current Colors
 
 - Foreground and background color selection
 - Click to swap foreground/background colors
 
-### Color Palette
+# Color Palette
 
 - 16-color ANSI palette (8 standard + 8 bright colors)
 - Real-time color preview
 - Quick color swap (Q key)
 - Double click to change color (XBIN files only)
 
+---
+
 # Tools
 
 ![tools](img/tools.png)
 
+Some tool such as "Brushes" have many options or sub-tools. Clicking the tool icon from the left menu will update (or clear) the current tool options section of the top bar.
+
 ## ![keyboard](img/keyboard.png) Keyboard Mode
 
-Full text input with navigation controls. Type characters directly onto the canvas with arrow keys, Home/End, Page Up/Down navigation.
+Full text input with navigation controls. Type characters directly onto the canvas. Use the F-key to type block shadhing characters like traditional ANSI editors. Navigate the canvas with arrow keys, Home/End, Page Up/Down navigation.
 
 ![f-key legend](img/fkeys.png)
 
@@ -37,20 +75,19 @@ _Tip_: click the F-key legend preview to insert that character to the current ce
 
 ### Freehand/Half Block
 
-Draw with half-blocks for pixel-like drawing. Pressure-sensitive drawing, hold Shift for straight lines. Perfect for detailed shading work.
+Draw with half-blocks for pixel-like drawing. Hold Shift for straight lines. Perfect for detailed shading work.
 
 ### Shading Brush
 
-Draw with shading blocks (░▒▓). Pressure-sensitive with 'reduce mode' when holding Shift. Ideal for gradients and texture effects.
+Draw with shading blocks (░▒▓). 'Reduce mode' when holding Shift. Ideal for gradients and texture effects. Includes a block color gradient picker. Click the 'X' to close it, or drag it around using the top area.
 
 ![shading-panel](img/shading-panel.png)
 
 ### Character Brush
 
-Draw with any ASCII/extended character from the character palette. Includes a character picker for selecting specific glyphs.
+Draw with any character from the font. Includes a character picker for selecting specific glyphs.
 
 ![character-panel](img/character-panel.png)
-
 
 ## ![fill](img/fill.png) Fill Tool
 
@@ -171,33 +208,3 @@ This button toggles light / dark mode interface colors
 ![dark-mode](img/dark-mode.png)
 
 ![light-mode](img/light-mode.png)
-
-# Top Bar
-
-## ![top-left-nav](img/top-left-nav.png) Menus
-
-### File Menu
-
-File operations allowing your to create, open, and save artwork in multiple file types
-
-![file-menu](img/file-menu.png)
-
-### Edit Menu
-
-Edit operations to quickly add/remove rows/columns, erase sections, and more.
-
-![edit-menu](img/edit-menu.png)
-
-### Sauce Editor
-
-Sauce is a special metadata format created by the ANSI text art scene. It allows for title, author, release group, and comments. Read more about the [Sauce Format](sauce-format).
-
-![sauce](img/sauce.png)
-
-## ![top-right-nav](img/top-right-nav.png) Status Display
-
-The section of the UI display the current canvas size, font, and cursor position. Clicking the Resolution or Font Name will open their respective options menus.
-
-![resolution](img/resolution.png)
-
-Text art is resolution is calculated by columns and rows. 80 x 25 is the default size of dial-up BBS screens, and is still a very common  size for text art to this day. But feel feel to make it as large as you like, even use the 80th column _\*gasps!\*_
