@@ -8,9 +8,10 @@ This directory contains comprehensive guides for using, developing, testing, and
 
 ### For Users
 - Start here: [Editor Client](editor-client)
+- Learn the [Interface](interface) visually with pictures
 - Learn keyboard shortcuts: [Editor Client - Key Bindings](editor-client#key-bindings--mouse-controls)
 - File formats: [Editor Client - File Operations](editor-client#file-operations)
-- [PWA Install](docs/install-pwa): Guide to installing the app on multiple platforms
+- [PWA Install](docs/install-pwa): Installation guide for multiple platforms
 
 ### For Developers
 - Start here: [Building and Developing](building-and-developing)
