@@ -21,6 +21,7 @@ This directory contains comprehensive guides for using, developing, testing, and
 ### For System Administrators
 - Start here: [Webserver Configuration](webserver-configuration)
 - Collaboration server: [Collaboration Server](collaboration-server)
+- Containerization: [Docker Containerization](docker)
 - Monitoring: [Other Tools - Monitoring Tools](other-tools#monitoring-tools)
 
 ---
