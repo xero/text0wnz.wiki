@@ -1,5 +1,7 @@
 # Contributor Code of Conduct
 
+> **By virtue of contributing to this project you agree to abide by these standards:**
+
 ## Our Pledge
 
 As maintainers and contributors, we pledge to make participation in our project a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation. We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy project.
@@ -53,4 +55,3 @@ You can publicly mention [@xero](https://github.com/xero) or privately via [PGP 
 ## Attribution
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org) and the [Speak Up! Community Code of Conduct](http://web.archive.org/web/20141109123859/http://speakup.io/coc.html)
-
