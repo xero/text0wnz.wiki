@@ -7,17 +7,20 @@ This directory contains comprehensive guides for using, developing, testing, and
 ## Quick Links
 
 ### For Users
+
 - Start here: [Editor Client](editor-client)
 - Learn the [Editor Interface](interface) visually with pictures
 - Learn keyboard shortcuts: [Editor Client - Key Bindings](editor-client#key-bindings--mouse-controls)
 - [PWA Install](docs/install-pwa): Installation guide for multiple platforms
 
 ### For Developers
+
 - Start here: [Building and Developing](building-and-developing)
 - Testing: [Testing Guide](testing)
 - Code quality: [Building and Developing - Linting and Formatting](building-and-developing#linting-and-formatting)
 
 ### For System Administrators
+
 - Start here: [Webserver Configuration](webserver-configuration)
 - Collaboration server: [Collaboration Server](collaboration-server)
 - Containerization: [Docker Containerization](docker)
@@ -136,7 +139,6 @@ This directory contains comprehensive guides for using, developing, testing, and
 - **[Examples](examples/)** - Sample artwork to view and edit
   - ANSI artwork by [xero](https://16colo.rs/artist/xero)
   - XBin artwork by [hellbeard](https://16colo.rs/artist/hellbeard)
-
 
 ## Docs Directory Structure
 

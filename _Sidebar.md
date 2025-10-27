@@ -37,7 +37,5 @@
 ### Supplemental
 - [Project Logos](logos)
 - [Other Tools](other-tools)
----
-## https://teXt.0w.nz
 
-
+# https://teXt.0w.nz
