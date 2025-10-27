@@ -193,9 +193,12 @@ User Action → State Update → Canvas Render → WebSocket Send → Server Bro
 
 **Network** (`network.js`, `websocket.js`)
 
-- WebSocket client (in Web Worker)
-- Connection management
-- Message protocol handling
+- WebSocket client (in Web Worker with security hardening)
+- Mandatory worker initialization sequence
+- Trusted URL construction from page location
+- Silent connection checks (non-intrusive)
+- Connection state management
+- Message protocol handling with input validation
 - Canvas synchronization
 - Chat functionality
 
@@ -332,22 +335,30 @@ Benefits:
 **Client to Server:**
 
 ```javascript
-['join', username][('nick', newUsername)][('chat', message)][('draw', blocks)][ // Join session // Change username // Send chat message // Drawing command
-	('resize', { columns, rows })
-][('fontChange', { fontName })][('iceColorsChange', { iceColors })][ // Canvas resize // Font change // ICE colors toggle
-	('letterSpacingChange', { letterSpacing })
-]; // Letter spacing toggle
+const clientProto =
+	(['join', username], // Join session
+	['nick', newUsername], // Change username
+	['chat', message], // Send chat message
+	['draw', blocks], // Drawing command
+	['resize', { columns, rows }], // Canvas resize
+	['fontChange', { fontName }], // Font change
+	['iceColorsChange', { iceColors }], // ICE colors toggle
+	['letterSpacingChange', { letterSpacing }]); // Letter spacing toggle
 ```
 
 **Server to Client:**
 
+`start` is the first command run after websocket initialization. It returns the connecting client's session id and the entire shared server state, which the editor caches. If the client chooses to join, the editor is reconfigured with the shared server data and chat features are enabled.
+
 ```javascript
-['start', sessionData, sessionID, userList][('join', username, sessionID)][ // Initial state // User joined
-	('part', sessionID)
-][('nick', username, sessionID)][('chat', username, message)][('draw', blocks)][ // User left // Username changed // Chat message // Drawing broadcast
-	('resize', { columns, rows })
-]; // Canvas resize broadcast
-// ... (canvas settings broadcasts)
+const serverProto =
+	(['start', sessionData, sessionID, userList], // Canvas data, client id, users
+	['join', username, sessionID], // User joined
+	['part', sessionID], // User left
+	['nick', username, sessionID], // Username changed
+	['chat', username, message], // Chat message
+	['draw', blocks], // Drawing broadcast
+	['resize', { columns, rows }]); // Canvas resize
 ```
 
 ### State Synchronization
@@ -816,13 +827,41 @@ WebSocket communication in worker thread keeps UI responsive:
 ```javascript
 // Main thread
 const worker = new Worker('websocket.js');
-worker.postMessage({ cmd: 'connect', url: serverUrl });
+// First message MUST be init to establish security context
+worker.postMessage({ cmd: 'init' });
 
 // Worker thread
 self.onmessage = e => {
 	const { cmd, data } = e.data;
 	// Handle WebSocket communication
 };
+```
+
+**Security Features:**
+
+- **Mandatory Initialization**: Worker requires `init` command as first message to establish security context
+- **Trusted URL Construction**: WebSocket URLs are constructed only from the worker's own `location` object (protocol, hostname, port)
+- **URL Validation**: Malformed WebSocket URLs are detected and rejected using URL constructor validation
+- **Input Sanitization**: All error messages and unknown commands sanitize output to prevent injection
+- **JSON Parsing Protection**: Invalid JSON from server is caught and safely logged without crashing
+- **Silent Connection Check**: Server availability is tested silently before prompting user, avoiding intrusive errors
+
+**Connection Flow:**
+
+```javascript
+// 1. Initialize worker with security context
+worker.postMessage({ cmd: 'init' });
+
+// 2. Worker establishes trusted parameters from its own location
+// allowedHostname = self.location.hostname
+// trustedProtocol = self.location.protocol === 'https:' ? 'wss:' : 'ws:'
+// trustedPort = self.location.port || (https ? '443' : '80')
+
+// 3. Silent connection check (optional)
+worker.postMessage({ cmd: 'connect', silentCheck: true });
+
+// 4. User chooses collaboration or local mode
+// 5. Full connection established if user opts in
 ```
 
 ### Storage Optimization
