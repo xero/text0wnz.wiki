@@ -1,1 +1,40 @@
-## **teXt0wnz wiki**\n\n<img src=https://raw.githubusercontent.com/xero/text0wnz/main/src/img/manifest/web-app-manifest-192x192.png width=150>\n\n### Users / Artists\n- [Editor Client](editor-client)\n- [Interface](interface)\n- [Key Bindings](editor-client#key-bindings--mouse-controls)\n- [PWA Install](docs/install-pwa)\n- [Font Previews](fonts)\n\n### Developers\n- [Architecture](architecture)\n- [Project Structure](project-structure)\n- [Building & Developing](building-and-developing)\n- [Testing Guide](testing)\n- [Code Quality](building-and-developing#linting-and-formatting)\n- [Environment Variables](environment-variables)\n\n### SysAdmins\n- [Webserver Config](webserver-configuration)\n- [Collaboration Server](collaboration-server)\n- [Containerization](docker)\n- [Monitoring](other-tools#monitoring-tools)\n- [CI/CD Pipeline](cicd)\n\n### Policies\n- [Security Policy](security)\n- [Privacy Policy](privacy)\n- [Code of Conduct](code_of_conduct)\n- [Contributing Guide](contributing)\n\n### Tech Specs\n- [SAUCE Format](sauce-format)\n- [XBin Format](xb-format)\n\n### Supplemental\n- [Project Logos](logos)\n- [Other Tools](other-tools)\n
+## **teXt0wnz wiki**
+
+<img src=https://raw.githubusercontent.com/xero/text0wnz/main/src/img/manifest/web-app-manifest-192x192.png width=150>
+
+### Users / Artists
+- [Editor Client](editor-client)
+- [Interface](interface)
+- [Key Bindings](editor-client#key-bindings--mouse-controls)
+- [PWA Install](docs/install-pwa)
+- [Font Previews](fonts)
+
+### Developers
+- [Architecture](architecture)
+- [Project Structure](project-structure)
+- [Building & Developing](building-and-developing)
+- [Testing Guide](testing)
+- [Code Quality](building-and-developing#linting-and-formatting)
+- [Environment Variables](environment-variables)
+
+### SysAdmins
+- [Webserver Config](webserver-configuration)
+- [Collaboration Server](collaboration-server)
+- [Containerization](docker)
+- [Monitoring](other-tools#monitoring-tools)
+- [CI/CD Pipeline](cicd)
+
+### Policies
+- [Security Policy](security)
+- [Privacy Policy](privacy)
+- [Code of Conduct](code_of_conduct)
+- [Contributing Guide](contributing)
+
+### Tech Specs
+- [SAUCE Format](sauce-format)
+- [XBin Format](xb-format)
+
+### Supplemental
+- [Project Logos](logos)
+- [Other Tools](other-tools)
+
