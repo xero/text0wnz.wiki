@@ -1173,7 +1173,7 @@ const debouncedSave = debounce(saveToIndexedDB, 500);
 
 ## Related Documentation
 
-- [Editor Client](editor-client) - Frontend features and usage
+- [Editor Client Manual](manual) - Frontend application guide
 - [Collaboration Server](collaboration-server) - Server setup and protocol
 - [Building and Developing](building-and-developing) - Build process
 - [Testing](testing) - Test architecture
