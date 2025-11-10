@@ -9,7 +9,7 @@ This directory contains comprehensive guides for using, developing, testing, and
 - Start here: [Editor Client](editor-client)
 - Learn the [Editor Interface](interface) visually with pictures
 - Learn keyboard shortcuts: [Editor Client - Key Bindings](editor-client#key-bindings--mouse-controls)
-- [PWA Install](docs/install-pwa): Installation guide for multiple platforms
+- [PWA Install](install-pwa): Installation guide for multiple platforms
 - [Fonts](fonts) - Complete font reference and previews
 
 ### For Developers
