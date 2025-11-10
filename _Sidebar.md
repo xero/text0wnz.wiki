@@ -6,7 +6,7 @@
 - [Editor Client](editor-client)
 - [Interface](interface)
 - [Key Bindings](editor-client#key-bindings--mouse-controls)
-- [PWA Install](docs/install-pwa)
+- [PWA Install](install-pwa)
 - [Font Previews](fonts)
 
 ### Developers
