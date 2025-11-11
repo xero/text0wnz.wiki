@@ -1,24 +1,26 @@
 # teXt0wnz Documentation
 
+![preview](https://raw.githubusercontent.com/wiki/xero/text0wnz/img/preview.png)
+
 This directory contains comprehensive guides for using, developing, testing, and deploying the **teXt0wnz** editor.
 
 ## Quick Links
 
 ### For Users / Artists
 
-- Start here: "[The Manual](manual)"
+- Start here: **[The Editor Manual](manual)**
 - [PWA Install](install-pwa): Installation guide for multiple platforms
 - [Fonts](fonts) - Complete font reference and previews
 
 ### For Developers
 
-- Start here: [Building and Developing](building-and-developing)
+- Start here: **[Building and Developing](building-and-developing)**
 - Testing: [Testing Guide](testing)
 - Code quality: [Building and Developing - Linting and Formatting](building-and-developing#linting-and-formatting)
 
 ### For System Administrators
 
-- Start here: [Webserver Configuration](webserver-configuration)
+- Start here: **[Webserver Configuration](webserver-configuration)**
 - Collaboration server: [Collaboration Server](collaboration-server)
 - Containerization: [Docker Containerization](docker)
 - Monitoring: [Other Tools - Monitoring Tools](other-tools#monitoring-tools)
@@ -27,7 +29,7 @@ This directory contains comprehensive guides for using, developing, testing, and
 
 ### Application Guides
 
-- **[The Manual](manual)** - Visual guide to the Frontend text art editor
+- **[Client Editor Manual](manual)** - Visual guide to the Frontend text art editor
   - Drawing tools and features
   - Keyboard shortcuts and mouse controls
   - Color management and palettes
