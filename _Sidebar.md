@@ -3,8 +3,9 @@
 <img src=https://raw.githubusercontent.com/xero/text0wnz/main/src/img/manifest/web-app-manifest-192x192.png width=96>
 
 ### Users / Artists
-- [Editor Manual](manual)
-- [Key Bindings](manual#key-bindings-summary)
+- [Editor Client](editor-client)
+- [Interface](interface)
+- [Key Bindings](editor-client#key-bindings--mouse-controls)
 - [PWA Install](docs/install-pwa)
 - [Font Previews](fonts)
 
