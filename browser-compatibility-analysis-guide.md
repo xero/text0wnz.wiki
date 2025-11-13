@@ -1,9 +1,9 @@
 # Browser Compatibility Analysis Guide
 
-**Version:** 1.0
-**Last Updated:** 2025-11-13 17:13:56 UTC
-**Authors:** @xero @copilot
-**Purpose:** Guide for analyzing browser compatibility using caniuse.com data
+- **Version:** 1.0
+- **Last Updated:** 2025-11-13 17:13:56 UTC
+- **Authors:** @xero @copilot
+- **Purpose:** Guide for analyzing browser compatibility using caniuse.com data
 
 ---
 
@@ -560,7 +560,7 @@ curl -L https://raw.githubusercontent.com/Fyrd/caniuse/main/features-json/[featu
 
 Alternatively, use a look like `githubread`:
 
-```bash
+```
 Tool: githubread
 Query: "Get the content of features-json/requestidlecallback.json from Fyrd/caniuse"
 ````
