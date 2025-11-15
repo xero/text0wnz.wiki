@@ -207,7 +207,7 @@ This document provides step-by-step instructions for installing a Progressive We
 - For Microsoft Edge (desktop/mobile), installation steps are nearly identical to Chrome.
 - Some browsers and platforms may not fully support all PWA features or installation flows.
 
-> [!INFO]
+> [!NOTE]
 > See: https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest
 
 ## Citations
