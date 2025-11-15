@@ -80,7 +80,7 @@ This document provides step-by-step instructions for installing a Progressive We
 
 ## 2. Desktop Safari (macOS)
 
-![safari install](https://raw.githubusercontent.com/wiki/xero/text0wnz/img/pwa-ios.png)
+![safari install](https://raw.githubusercontent.com/wiki/xero/text0wnz/img/pwa-safari.png)
 
 **Steps:**
 
@@ -113,16 +113,16 @@ This document provides step-by-step instructions for installing a Progressive We
 
 ---
 
-## 4. iPadOS (Safari)
+## 4. iPadOS / iOS (Safari)
 
 ![ipad install](https://raw.githubusercontent.com/wiki/xero/text0wnz/img/pwa-ios.png)
 
 **Steps:**
 
-1. Open the website in Safari on your iPad.
+1. Open the website in Safari on your iPad or iPhone.
 2. Tap the "Share" button (square with an arrow pointing up).
-3. Tap “Add to Home Screen.”
-4. Enter a name for the app and tap "Add."
+3. Tap the "More" button (Three dots).
+4. Tap “Add to Home Screen.”
 5. The web app will appear on your home screen and can be launched like any other app.
 
 **What you get after installing:**
