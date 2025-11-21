@@ -5,6 +5,7 @@
 ### Users / Artists
 - [Editor Manual](manual)
 - [Key Bindings](manual#key-bindings-summary)
+- [Tutorials](tutorials)
 - [PWA Install](install-pwa)
 - [Font Previews](fonts)
 
