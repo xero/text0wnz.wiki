@@ -585,5 +585,5 @@ For production deployments with high traffic:
 ## See Also
 
 - [Webserver Configuration](webserver-configuration) - Nginx and reverse proxy setup
-- [Editor Client Manual](manual) - Frontend application guide
+- [Client Editor Manual](manual) - Visual guide to the Frontend text art editor
 - [Building and Developing](building-and-developing) - Development workflow

@@ -992,5 +992,5 @@ Tests run automatically on:
 ## See Also
 
 - [Building and Developing](building-and-developing) - Build process and tools
-- [Editor Client Manual](manual) - Frontend application guide
+- [Client Editor Manual](manual) - Visual guide to the Frontend text art editor
 - [Collaboration Server](collaboration-server) - Backend server details

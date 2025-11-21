@@ -804,5 +804,5 @@ bun upgrade  # Update to latest version
 
 - [Testing](testing) - Testing framework details
 - [Collaboration Server](collaboration-server) - Server configuration
-- [Editor Client Manual](manual) - Frontend application guide
+- [Client Editor Manual](manual) - Visual guide to the Frontend text art editor
 - [Other Tools](other-tools) - Additional development tools
