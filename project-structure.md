@@ -675,7 +675,8 @@ tests/
     └── wiki.yml               # Wiki documentation sync
 ```
 
-See [CI/CD Pipeline](cicd) for detailed workflow documentation.
+> [!INFO]
+> See [CI/CD Pipeline](cicd) for detailed workflow documentation.
 
 ## Build Output
 
